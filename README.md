@@ -9,7 +9,6 @@ A static site: plain HTML, CSS and a little JavaScript. No build step, no framew
 | Path | What it is |
 |---|---|
 | `index.html` | Landing page |
-| `projects/` | Project pages (pingbot, focusrite, hosting guide) |
 | `gallery/` | Photo gallery (`images/`, `images/thumbs/`) |
 | `qsl/` | QSL card |
 | `privacy/`, `terms/` | Privacy policy and terms of use |
